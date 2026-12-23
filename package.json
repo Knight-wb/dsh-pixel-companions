@@ -1,0 +1,74 @@
+{
+  "name": "dsh-pixel-companions",
+  "version": "1.3.3",
+  "description": "Pixel companions for DeepSeek Harness: Starwhale, Coral Crab & two Minis with seasonal decor, 7 props, 5 emotions, 5 skits, 12 session reactions, and draggable floating toggle. Zero host theme overrides. · 像素桌宠：零主题侵入，含四季装饰、道具、情绪小剧场与 12 种会话联动。",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://github.com/Knight-wb/dsh-pixel-companions#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Knight-wb/dsh-pixel-companions.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Knight-wb/dsh-pixel-companions/issues"
+  },
+  "icon": "./assets/icon.svg",
+  "main": "./lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./assets/icon.svg"
+  },
+  "files": [
+    "lib",
+    "locale/*.json",
+    "docs/DETAIL*.md",
+    "assets/icon.svg",
+    "assets/icon-256.png",
+    "cordis.patch.yml",
+    "LICENSE",
+    "NOTICE",
+    "THIRD_PARTY_NOTICES.md",
+    "README.md",
+    "README.en.md"
+  ],
+  "keywords": [
+    "deepseek",
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "cordis",
+    "pixel-pet",
+    "desktop-pet",
+    "companions",
+    "seasonal-decor"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    },
+    "compatibility": {
+      "dshReleases": {
+        "0.2.1-rc.3": "compatible",
+        "0.2.2-alpha.2": "compatible",
+        "0.2.2-rc.1": "compatible"
+      }
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {}
+}
