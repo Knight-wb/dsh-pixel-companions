@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-v1.3.3-38bdf8" alt="version" />
+  <img src="https://img.shields.io/badge/version-v1.3.4-38bdf8" alt="version" />
   <img src="https://img.shields.io/badge/license-MIT-34d399" alt="license" />
   <img src="https://img.shields.io/badge/deps-0-a78bfa" alt="zero deps" />
   <img src="https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4d6bfe" alt="dsh" />
@@ -104,7 +104,7 @@ Auto-switches between **Christmas**, **New Year**, and **Spring Festival** by Gr
 dsh plugin --profile web add github:Knight-wb/dsh-pixel-companions
 
 # Or install the prebuilt .tgz from GitHub Releases
-dsh plugin --profile web add ./dsh-pixel-companions-1.3.3.tgz
+dsh plugin --profile web add ./dsh-pixel-companions-1.3.4.tgz
 ```
 
 Restart `dsh web` and hard-refresh (`Ctrl + Shift + R`).

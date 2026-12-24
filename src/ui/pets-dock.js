@@ -54,7 +54,7 @@ const DOCK_CSS = `
 .dsh-pets-dock-toggle {
   position: fixed;
   right: 20px;
-  bottom: 24px;
+  bottom: 66px;
   z-index: 40;
   height: 32px;
   padding: 0 12px;
@@ -272,7 +272,7 @@ export function mountPetsDock({ doc, win, configStore, mountSettings, onOpenChan
       toggle.style.left = '';
       toggle.style.top = '';
       toggle.style.right = '20px';
-      toggle.style.bottom = '24px';
+      toggle.style.bottom = '66px';
       return;
     }
     const clamped = clampTogglePos(savedTogglePos);

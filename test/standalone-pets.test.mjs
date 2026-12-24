@@ -92,12 +92,17 @@ test('standalone v1.3.0 has distinct locale title, matching dock version, and no
   assert.ok(dockSrc.includes('🐳 像素桌宠'), 'pets-dock header should display 🐳 像素桌宠');
   assert.ok(dockSrc.includes('toggle-pos:v1'), 'pets-dock floating toggle must persist dragged position');
   assert.ok(dockSrc.includes('floatingToggle'), 'pets-dock floating toggle must respect settings toggle');
+  assert.ok(dockSrc.includes('bottom: 66px'), 'pets-dock default floating pill should offset above prism-theme pill');
   assert.equal(dockSrc.includes('top: 96px'), false, 'pets dock button must not float at top: 96px');
+  const viewGuardSrc = fs.readFileSync(path.join(ROOT, 'src/core/view-guard.js'), 'utf8');
+  assert.ok(viewGuardSrc.includes("NON_CHAT_VIEW_ATTR = 'data-dsh-pets-non-chat-view'"), 'view-guard must use isolated pets attr');
+  assert.ok(fs.existsSync(path.join(ROOT, 'scripts/install-dsh.mjs')), 'install-dsh.mjs must exist');
+  assert.ok(fs.existsSync(path.join(ROOT, 'scripts/uninstall-dsh.mjs')), 'uninstall-dsh.mjs must exist');
   const settingsSrc = fs.readFileSync(path.join(ROOT, 'src/ui/pets-settings-panel.js'), 'utf8');
   assert.ok(settingsSrc.includes('petSpeechBubble'), 'standalone settings panel must expose petSpeechBubble switch');
   assert.ok(settingsSrc.includes('floatingToggle'), 'standalone settings panel must expose floatingToggle switch');
   assert.ok(settingsSrc.includes('@Knight-wb'), 'standalone settings panel must show minimal @Knight-wb link');
-  assert.ok(settingsSrc.includes('v1.3.3'), 'standalone settings panel must show v1.3.3');
+  assert.ok(settingsSrc.includes('v1.3.4'), 'standalone settings panel must show v1.3.4');
   for (const unwanted of ['定制维护', '独立版', '独立纯 MIT', '零主题侵入', '原创']) {
     assert.equal(settingsSrc.includes(unwanted), false, `standalone settings panel must not include: ${unwanted}`);
   }

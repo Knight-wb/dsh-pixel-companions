@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/version-v1.3.3-38bdf8" alt="version" />
+  <img src="https://img.shields.io/badge/version-v1.3.4-38bdf8" alt="version" />
   <img src="https://img.shields.io/badge/license-MIT-34d399" alt="license" />
   <img src="https://img.shields.io/badge/deps-0-a78bfa" alt="zero deps" />
   <img src="https://img.shields.io/badge/DeepSeek%20Harness-0.2.x-4d6bfe" alt="dsh" />
@@ -133,10 +133,10 @@ dsh plugin --profile web add github:Knight-wb/dsh-pixel-companions
 
 ### 方式二：从 GitHub Release 离线安装（`.tgz` / `.zip`）
 
-前往 [Releases](https://github.com/Knight-wb/dsh-pixel-companions/releases) 下载 `dsh-pixel-companions-1.3.3.tgz`：
+前往 [Releases](https://github.com/Knight-wb/dsh-pixel-companions/releases) 下载 `dsh-pixel-companions-1.3.4.tgz`：
 
 ```sh
-dsh plugin --profile web add ./dsh-pixel-companions-1.3.3.tgz
+dsh plugin --profile web add ./dsh-pixel-companions-1.3.4.tgz
 ```
 
 ### 方式三：DSH 插件市场

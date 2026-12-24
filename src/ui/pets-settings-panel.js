@@ -479,7 +479,7 @@ export function mountPetsSettingsPanel(container, configStore, _getStats, onActi
   aTitle.textContent = '像素桌宠';
   const aVer = doc.createElement('span');
   aVer.className = 'dsh-pets-about-ver';
-  aVer.textContent = '· v1.3.3';
+  aVer.textContent = '· v1.3.4';
   aMeta.appendChild(aTitle);
   aMeta.appendChild(aVer);
   const aLink = doc.createElement('a');
